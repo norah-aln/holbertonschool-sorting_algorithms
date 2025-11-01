@@ -1,0 +1,11 @@
+*-main.c
+*.o
+*.out
+a.out
+bubble
+insertion
+select
+quick
+*~
+*.swp
+.vscode/
